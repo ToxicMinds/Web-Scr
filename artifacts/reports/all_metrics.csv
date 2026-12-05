@@ -1,4 +1,46 @@
 retailer,category,title,brand,currency,pack_content_g,price,price_per_kg,price_per_reference_serving,price_per_100g_protein,protein_grams_per_currency,cost_per_serving,cost_per_month,cost_per_year,availability,url
+aktin,whey_protein,Grass‑fed Whey Protein 73,,EUR,1000.0,37.99,37.99,0.94975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-73/bourbon-vanilka-1-000-g-47599
+aktin,whey_protein,Grass‑fed Whey Protein 73,,EUR,1000.0,37.99,37.99,0.94975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-73
+aktin,whey_protein,Grass‑fed Whey Protein 73,,EUR,500.0,22.99,45.98,1.1495,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-73/cokoladove-brownie-500-g-47720
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein
+aktin,whey_protein,Grass‑fed Whey Protein 73,,EUR,500.0,22.99,45.98,1.1495,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-73/bourbon-vanilka-500-g-47719
+aktin,whey_protein,Grass‑fed Whey Protein 73,,EUR,1000.0,37.99,37.99,0.94975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-73/karamelove-macchiato-1-000-g-47726
+aktin,whey_protein,Grass‑fed Whey Protein 73,,EUR,1000.0,37.99,37.99,0.94975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-73/skoricova-rolka-1-000-g-47723
+aktin,whey_protein,Grass‑fed Whey Protein 73,,EUR,1000.0,37.99,37.99,0.94975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-73/bez-prichute-1-000-g-47600
+aktin,whey_protein,Grass‑fed Whey Protein 73,,EUR,500.0,16.94,33.88,0.847,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-73/skoricova-rolka-500-g-47722
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,1000.0,29.99,29.99,0.74975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/cokolada-1-000-g-32051
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,1000.0,29.99,29.99,0.74975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/skoricova-rolka-1-000-g-34890
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/biela-cokolada-a-kokos-1-000-g-45777
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/bez-prichute-1-000-g-33575
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,2000.0,69.99,34.995,0.874875,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/skoricova-rolka-2-000-g-34918
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,300.0,19.99,66.63333333333334,1.6658333333333333,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/cokolada-300-g-10-x-30g-46005
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,2000.0,69.99,34.995,0.874875,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/vanilka-2-000-g-33422
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/jahodovy-milkshake-1-000-g-34889
+aktin,whey_protein,Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-whey-protein-2
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,2000.0,69.99,34.995,0.874875,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/cokolada-2-000-g-33424
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/pistacie-1-000-g-45209
+aktin,whey_protein,Clear Whey Isolate,,EUR,500.0,20.99,41.98,1.0495,,,,,,in_stock,https://aktin.sk/vilgain-clear-whey-isolate/peach-fuzz-500-g-43909
+aktin,whey_protein,Clear Whey Isolate,,EUR,500.0,20.99,41.98,1.0495,,,,,,in_stock,https://aktin.sk/vilgain-clear-whey-isolate/zlty-melon-s-mangom-500-g-45988
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,2000.0,69.99,34.995,0.874875,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/bez-prichute-2-000-g-33576
+aktin,whey_protein,Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-whey-protein-2/cokolada-s-lieskovymi-orechmi-1-000-g-44469
+aktin,whey_protein,Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-whey-protein-2/vanilka-1-000-g-44470
+aktin,whey_protein,Whey Protein,,EUR,1000.0,35.99,35.99,0.89975,,,,,,in_stock,https://aktin.sk/vilgain-whey-protein-2/skoricove-lupienky-1-000-g-44472
+aktin,whey_protein,Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-whey-protein-2/bez-prichute-1-000-g-44904
+aktin,whey_protein,Grass‑Fed Multi Whey Protein,,EUR,900.0,27.99,31.1,0.7775,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-multi-whey-protein
+aktin,whey_protein,Clear Whey Isolate,,EUR,500.0,20.99,41.98,1.0495,,,,,,in_stock,https://aktin.sk/vilgain-clear-whey-isolate/lemon-splash-500-g-42560
+aktin,whey_protein,Clear Whey Isolate,,EUR,500.0,34.99,69.98,1.7495,,,,,,in_stock,https://aktin.sk/vilgain-clear-whey-isolate/strawberry-lemonade-500-g-43863
+aktin,whey_protein,Grass‑Fed Whey Protein Isolate,,EUR,1000.0,54.99,54.99,1.37475,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein-isolate/vanilka-1-000-g-41892
+aktin,whey_protein,Clear Whey Isolate,,EUR,500.0,34.99,69.98,1.7495,,,,,,in_stock,https://aktin.sk/vilgain-clear-whey-isolate
+aktin,whey_protein,Whey Protein BIO,,EUR,1000.0,44.99,44.99,1.12475,,,,,,in_stock,https://aktin.sk/vilgain-whey-protein-bio
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/slany-karamel-1-000-g-35961
+aktin,whey_protein,Grass‑Fed Whey Protein,,EUR,2000.0,69.99,34.995,0.874875,,,,,,in_stock,https://aktin.sk/vilgain-grass-fed-whey-protein/slany-karamel-2-000-g-35962
+aktin,whey_protein,Whey Protein,,EUR,1000.0,39.99,39.99,0.99975,,,,,,in_stock,https://aktin.sk/vilgain-whey-protein-2/biela-cokolada-1-000-g-45346
+aktin,creatine_monohydrate,Kreatín Monohydrát,,EUR,500.0,16.99,33.98,0.8495,,,,,,in_stock,https://aktin.sk/vilgain-kreatin
+aktin,creatine_monohydrate,Kreatín Monohydrát,,EUR,500.0,18.99,37.98,0.9495,,,,,,in_stock,https://aktin.sk/vilgain-kreatin/mango-a-pomaranc-500-g-45659
+aktin,creatine_monohydrate,Kreatín Creapure® Monohydrát,,EUR,300.0,24.99,83.3,2.0825,,,,,,in_stock,https://aktin.sk/vilgain-kreatin-creapure-r
+aktin,creatine_monohydrate,Kreatín Monohydrát,,EUR,300.0,11.49,38.3,0.9575,,,,,,in_stock,https://aktin.sk/vilgain-kreatin/bez-prichute-300-g-46888
+aktin,creatine_monohydrate,Kreatín Creapure® Monohydrát,,EUR,500.0,35.99,71.98,1.7995,,,,,,in_stock,https://aktin.sk/vilgain-kreatin-creapure-r/bez-prichute-500-g-42607
+aktin,creatine_monohydrate,Elektrolyty + Kreatín Monohydrát,,EUR,330.0,17.99,54.515151515151516,1.3628787878787878,,,,,,in_stock,https://aktin.sk/vilgain-elektrolyty-kreatin
 bulk,whey_protein,Pure Whey Protein™ - Chocolate 1kg,Bulk,GBP,1000.0,32.99,32.99,0.82475,,,,,,in_stock,https://www.bulk.com/uk/products/pure-whey-protein/bpb-wpc8-0000
 bulk,whey_protein,Pure Whey Protein™ - Chocolate 2.5kg,Bulk,GBP,2500.0,77.99,31.196,0.7799,,,,,,in_stock,https://www.bulk.com/uk/products/pure-whey-protein/bpb-wpc8-0000
 bulk,whey_protein,Pure Whey Protein™ - Chocolate 5kg,Bulk,GBP,5000.0,149.99,29.998,0.74995,,,,,,in_stock,https://www.bulk.com/uk/products/pure-whey-protein/bpb-wpc8-0000
@@ -26,9 +68,9 @@ bulk,whey_protein,Organic Pure Whey Protein™ - Unflavoured 2.5kg,Bulk,GBP,2500
 bulk,whey_protein,Clear Whey Isolate - Cloudy Lemonade  500g,Bulk,GBP,500.0,26.99,53.98,1.3495,,,,,,out_of_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
 bulk,whey_protein,Clear Whey Isolate - Cloudy Lemonade  1kg,Bulk,GBP,1000.0,49.99,49.99,1.24975,,,,,,out_of_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
 bulk,whey_protein,Clear Whey Isolate - Apple & Blackcurrant 2kg,Bulk,GBP,2000.0,94.99,47.495,1.187375,,,,,,in_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
-bulk,whey_protein,Clear Whey Isolate - Blue Raspberry 800g,Bulk,GBP,800.0,54.99,68.7375,1.7184375,,,,,,in_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
-bulk,whey_protein,Clear Whey Isolate - Cherry Bomb 400g,Bulk,GBP,400.0,29.99,74.975,1.874375,,,,,,in_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
-bulk,whey_protein,Clear Whey Isolate - Pink Lemonade 1.6kg,Bulk,GBP,1600.0,99.99,62.49375,1.56234375,,,,,,in_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
+bulk,whey_protein,Clear Whey Isolate - Blue Raspberry 800g,Bulk,GBP,800.0,41.99,52.4875,1.3121875,,,,,,in_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
+bulk,whey_protein,Clear Whey Isolate - Cherry Bomb 400g,Bulk,GBP,400.0,21.99,54.975,1.374375,,,,,,in_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
+bulk,whey_protein,Clear Whey Isolate - Pink Lemonade 1.6kg,Bulk,GBP,1600.0,78.99,49.36875,1.23421875,,,,,,in_stock,https://www.bulk.com/uk/products/clear-whey-isolate/bpb-cwhe
 bulk,whey_protein,Daily Whey Protein - Banana 4kg,Bulk,GBP,4000.0,77.99,19.4975,0.4874375,,,,,,in_stock,https://www.bulk.com/uk/products/daily-whey/bpb-dwhe
 bulk,whey_protein,Daily Whey Protein - Banana 900g,Bulk,GBP,900.0,19.99,22.211111111111112,0.5552777777777778,,,,,,in_stock,https://www.bulk.com/uk/products/daily-whey/bpb-dwhe
 bulk,whey_protein,Daily Whey Protein - Banana 2kg,Bulk,GBP,2000.0,39.99,19.995,0.499875,,,,,,in_stock,https://www.bulk.com/uk/products/daily-whey/bpb-dwhe
@@ -87,10 +129,9 @@ gymbeam,whey_protein,BIO Whey Protein - GymBeam 900 g - kakao,GymBeam,EUR,900.0,
 gymbeam,whey_protein,Just Whey Grass-Fed Protein – GymBeam 1000 g - bez príchute - 01,GymBeam,EUR,1000.0,38.95,38.95,0.97375,,,,,,in_stock,https://gymbeam.sk/just-whey-gymbeam.html
 gymbeam,whey_protein,Just Whey Grass-Fed Protein – GymBeam 2000 g - bez príchute - 01,GymBeam,EUR,2000.0,71.95,35.975,0.899375,,,,,,in_stock,https://gymbeam.sk/just-whey-gymbeam.html
 gymbeam,whey_protein,Just Whey Grass-Fed Protein – GymBeam 500 g - čučoriedkový jogurt - 01,GymBeam,EUR,500.0,24.95,49.9,1.2475,,,,,,in_stock,https://gymbeam.sk/just-whey-gymbeam.html
-gymbeam,whey_protein,Yum Yum Whey - BeastPink 1000 g - čokoláda lieskový oriešok,GymBeam,EUR,1000.0,38.95,38.95,0.97375,,,,,,out_of_stock,https://gymbeam.sk/protein-yum-yum-whey-beast-pink.html
+gymbeam,whey_protein,Yum Yum Whey - BeastPink 1000 g - čokoláda lieskový oriešok,GymBeam,EUR,1000.0,38.95,38.95,0.97375,,,,,,in_stock,https://gymbeam.sk/protein-yum-yum-whey-beast-pink.html
 gymbeam,whey_protein,Yum Yum Whey - BeastPink 500 g - jahoda,GymBeam,EUR,500.0,24.95,49.9,1.2475,,,,,,in_stock,https://gymbeam.sk/protein-yum-yum-whey-beast-pink.html
-gymbeam,whey_protein,Whey Proteín - Mammut Nutrition 1000 g - snickerdoodle sušienka,GymBeam,EUR,1000.0,31.95,31.95,0.79875,,,,,,out_of_stock,https://gymbeam.sk/whey-protein-mammut-nutrition.html
-gymbeam,whey_protein,Whey Proteín - Mammut Nutrition 3000 g - čokoláda,GymBeam,EUR,3000.0,93.95,31.316666666666666,0.7829166666666667,,,,,,out_of_stock,https://gymbeam.sk/whey-protein-mammut-nutrition.html
+gymbeam,whey_protein,Whey Proteín - Mammut Nutrition 1000 g - Strawberry Cheesecake Chocolate Chip,GymBeam,EUR,1000.0,31.95,31.95,0.79875,,,,,,in_stock,https://gymbeam.sk/whey-protein-mammut-nutrition.html
 gymbeam,whey_protein,Whey Protein - GYMQUEEN chocolate - 500 g,GymBeam,EUR,500.0,21.95,43.9,1.0975,,,,,,out_of_stock,https://gymbeam.sk/whey-protein-gymqueen.html
 gymbeam,whey_protein,Protein Anabolic Whey - GymBeam 2500 g - čokoláda,GymBeam,EUR,2500.0,71.95,28.78,0.7195,,,,,,in_stock,https://gymbeam.sk/protein-anabolic-whey-gymbeam.html
 gymbeam,whey_protein,Protein Anabolic Whey - GymBeam 1000 g - čokoláda,GymBeam,EUR,1000.0,31.95,31.95,0.79875,,,,,,in_stock,https://gymbeam.sk/protein-anabolic-whey-gymbeam.html
@@ -119,22 +160,22 @@ protein_works,whey_protein,Diet Whey Protein Isolate,The Protein Works,GBP,2000.
 protein_works,whey_protein,Diet Whey Protein Isolate,The Protein Works,GBP,4000.0,151.99,37.9975,0.9499375,,,,,,out_of_stock,https://www.theproteinworks.com/whey-protein-90-isolate-january
 protein_works,whey_protein,Clear Diet Whey Protein Protein,The Protein Works,GBP,500.0,23.99,47.98,1.1995,,,,,,in_stock,https://www.theproteinworks.com/clear-diet-whey-protein
 protein_works,whey_protein,Clear Diet Whey Protein Protein,The Protein Works,GBP,1000.0,44.99,44.99,1.12475,,,,,,in_stock,https://www.theproteinworks.com/clear-diet-whey-protein
-protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,600.0,21.99,36.65,0.91625,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-extreme
-protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,1200.0,36.49,30.408333333333335,0.7602083333333334,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-extreme
-protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,2400.0,69.99,29.1625,0.7290625,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-extreme
-protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,4800.0,136.49,28.435416666666665,0.7108854166666667,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-extreme
-protein_works,whey_protein,Whey Protein 80,The Protein Works,GBP,500.0,18.99,37.98,0.9495,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-black
-protein_works,whey_protein,Whey Protein 80,The Protein Works,GBP,1000.0,32.99,32.99,0.82475,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-black
-protein_works,whey_protein,Whey Protein 80,The Protein Works,GBP,2000.0,57.49,28.745,0.718625,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-black
-protein_works,whey_protein,Whey Protein 80,The Protein Works,GBP,4000.0,122.49,30.6225,0.7655625,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-black
-protein_works,whey_protein,Whey Protein 360 - Vanilla,The Protein Works,GBP,600.0,16.49,27.483333333333334,0.6870833333333334,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-black-innovation
-protein_works,whey_protein,Whey Protein 360 - Vanilla,The Protein Works,GBP,1200.0,25.99,21.658333333333335,0.5414583333333334,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-black-innovation
-protein_works,whey_protein,Whey Protein 360 - Vanilla,The Protein Works,GBP,2400.0,48.99,20.4125,0.5103125,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-black-innovation
-protein_works,whey_protein,Whey Protein 360 - Vanilla,The Protein Works,GBP,4800.0,103.49,21.560416666666665,0.5390104166666667,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-black-innovation
-protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,600.0,19.99,33.31666666666667,0.8329166666666666,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360
-protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,1200.0,32.99,27.491666666666667,0.6872916666666666,,,,,,out_of_stock,https://www.theproteinworks.com/whey-protein-360
-protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,2400.0,62.99,26.245833333333334,0.6561458333333333,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360
-protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,4800.0,123.49,25.727083333333333,0.6431770833333333,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360
-protein_works,whey_protein,Whey Protein 80 - GOLD - Banana Smooth,The Protein Works,GBP,500.0,18.99,37.98,0.9495,,,,,,out_of_stock,https://www.theproteinworks.com/whey-protein-80-concentrate
-protein_works,whey_protein,Whey Protein 80 - GOLD - Banana Smooth,The Protein Works,GBP,1000.0,32.99,32.99,0.82475,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-concentrate
-protein_works,whey_protein,Whey Protein 80 - GOLD - Banana Smooth,The Protein Works,GBP,2000.0,57.49,28.745,0.718625,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-concentrate
+protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,600.0,26.99,44.983333333333334,1.1245833333333333,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-extreme
+protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,1200.0,45.49,37.90833333333333,0.9477083333333334,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-extreme
+protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,2400.0,85.99,35.829166666666666,0.8957291666666667,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-extreme
+protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,4800.0,167.49,34.89375,0.87234375,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-extreme
+protein_works,whey_protein,Whey Protein 80,The Protein Works,GBP,500.0,20.49,40.98,1.0245,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-black
+protein_works,whey_protein,Whey Protein 80,The Protein Works,GBP,1000.0,34.99,34.99,0.87475,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-black
+protein_works,whey_protein,Whey Protein 80,The Protein Works,GBP,2000.0,65.99,32.995,0.824875,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-black
+protein_works,whey_protein,Whey Protein 80,The Protein Works,GBP,4000.0,127.99,31.9975,0.7999375,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-black
+protein_works,whey_protein,Whey Protein 360 - Vanilla,The Protein Works,GBP,600.0,22.49,37.483333333333334,0.9370833333333334,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-black-innovation
+protein_works,whey_protein,Whey Protein 360 - Vanilla,The Protein Works,GBP,1200.0,38.29,31.908333333333335,0.7977083333333334,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-black-innovation
+protein_works,whey_protein,Whey Protein 360 - Vanilla,The Protein Works,GBP,2400.0,75.49,31.454166666666666,0.7863541666666667,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-black-innovation
+protein_works,whey_protein,Whey Protein 360 - Vanilla,The Protein Works,GBP,4800.0,148.99,31.039583333333333,0.7759895833333333,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360-black-innovation
+protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,600.0,24.49,40.81666666666667,1.0204166666666667,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360
+protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,1200.0,40.99,34.15833333333333,0.8539583333333334,,,,,,out_of_stock,https://www.theproteinworks.com/whey-protein-360
+protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,2400.0,77.99,32.49583333333333,0.8123958333333333,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360
+protein_works,whey_protein,Whey Protein 360,The Protein Works,GBP,4800.0,151.99,31.664583333333333,0.7916145833333333,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-360
+protein_works,whey_protein,Whey Protein 80 - GOLD - Banana Smooth,The Protein Works,GBP,500.0,20.49,40.98,1.0245,,,,,,out_of_stock,https://www.theproteinworks.com/whey-protein-80-concentrate
+protein_works,whey_protein,Whey Protein 80 - GOLD - Banana Smooth,The Protein Works,GBP,1000.0,34.99,34.99,0.87475,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-concentrate
+protein_works,whey_protein,Whey Protein 80 - GOLD - Banana Smooth,The Protein Works,GBP,2000.0,65.99,32.995,0.824875,,,,,,in_stock,https://www.theproteinworks.com/whey-protein-80-concentrate
