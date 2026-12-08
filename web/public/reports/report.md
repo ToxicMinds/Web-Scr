@@ -1,6 +1,6 @@
 # Supplement Optimizer Report
 
-_Generated: 2026-12-07 11:58:30 UTC_
+_Generated: 2026-12-08 13:38:07 UTC_
 Destination: **SK** · Base currency: **EUR**
 
 ## Best Basket
@@ -21,7 +21,7 @@ _Fulfilled: whey_protein: 5000 g, creatine_monohydrate: 2000 g_
 | retailer | slug | feasible | total_eur | shipping_confidence |
 | --- | --- | --- | --- | --- |
 | Bulk | bulk | True | 189.36 | determined |
-| GymBeam | gymbeam | True | 191.23 | determined |
+| GymBeam | gymbeam | True | 196.41 | determined |
 | Aktin | aktin | False |  |  |
 | The Protein Works | protein_works | False |  |  |
 
