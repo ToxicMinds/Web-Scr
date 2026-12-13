@@ -1,5 +1,5 @@
 retailer,slug,feasible,total_eur,shipping_confidence
 Bulk,bulk,true,189.36,determined
 GymBeam,gymbeam,true,196.41,determined
-Aktin,aktin,false,,
+Aktin,aktin,true,243.93,determined
 The Protein Works,protein_works,false,,
