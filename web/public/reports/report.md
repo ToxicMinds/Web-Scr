@@ -1,6 +1,6 @@
 # Supplement Optimizer Report
 
-_Generated: 2026-12-13 16:32:27 UTC_
+_Generated: 2026-12-14 17:54:56 UTC_
 Destination: **SK** · Base currency: **EUR**
 
 ## Best Basket
@@ -21,7 +21,7 @@ _Fulfilled: whey_protein: 5000 g, creatine_monohydrate: 2000 g_
 | retailer | slug | feasible | total_eur | shipping_confidence |
 | --- | --- | --- | --- | --- |
 | Bulk | bulk | True | 189.36 | determined |
-| GymBeam | gymbeam | True | 196.41 | determined |
+| GymBeam | gymbeam | True | 201.21 | determined |
 | Aktin | aktin | True | 243.93 | determined |
 | The Protein Works | protein_works | False |  |  |
 
@@ -49,6 +49,5 @@ _No data._
 | aktin | Elektrolyty + Kreatín Monohydrát | 17.99 | 330 | 54.515 | https://aktin.sk/vilgain-elektrolyty-kreatin |
 | aktin | Kreatín Creapure® Monohydrát | 35.99 | 500 | 71.98 | https://aktin.sk/vilgain-kreatin-creapure-r/bez-prichute-500-g-42607 |
 | bulk | Creatine Monohydrate (Creapure®️) - Unflavoured 1kg | 79.99 | 1000 | 79.99 | https://www.bulk.com/uk/products/creapure-creatine-monohydrate/bpb-crea-0000 |
-| aktin | Kreatín Creapure® Monohydrát | 24.99 | 300 | 83.3 | https://aktin.sk/vilgain-kreatin-creapure-r |
 | bulk | Creatine Monohydrate (Creapure®️) - Unflavoured 500g | 41.99 | 500 | 83.98 | https://www.bulk.com/uk/products/creapure-creatine-monohydrate/bpb-crea-0000 |
 | bulk | Creatine Monohydrate (Creapure®️) - Unflavoured 100g | 10.99 | 100 | 109.9 | https://www.bulk.com/uk/products/creapure-creatine-monohydrate/bpb-crea-0000 |
