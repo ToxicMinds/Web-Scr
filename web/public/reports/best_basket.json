@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T09:26:17.782714+00:00",
+  "generated_at": "2026-12-23T09:00:25.822772+00:00",
   "destination_country": "SK",
   "base_currency": "EUR",
   "best_basket": {
-    "id": "5266828c-93bb-46e1-abf3-a5ba9d1a2303",
+    "id": "9cd8b36b-be69-495b-93c4-21fc4bcc505b",
     "strategy": "single_retailer",
     "currency": "EUR",
     "sub_baskets": [
@@ -12,7 +12,7 @@
         "lines": [
           {
             "offer": {
-              "id": "187d0c75-ad1c-41bd-9c82-48fe6a1c12ac",
+              "id": "b35a5256-205c-4b58-ab56-c0b5981b3e93",
               "retailer_slug": "bulk",
               "category": "whey_protein",
               "title": "Pure Whey Protein\u2122 - Chocolate 1kg",
@@ -34,7 +34,7 @@
               "creatine_form": null,
               "attributes": {},
               "ships_to": null,
-              "scraped_at": "2026-12-22T09:26:14.221471Z"
+              "scraped_at": "2026-12-23T09:00:19.837723Z"
             },
             "quantity": 1,
             "unit_price": {
@@ -49,7 +49,7 @@
           },
           {
             "offer": {
-              "id": "810c2f4a-b43c-40b9-af5e-cc81790d2b55",
+              "id": "1670d815-334f-47ae-911c-39a71347cec0",
               "retailer_slug": "bulk",
               "category": "whey_protein",
               "title": "Daily Whey Protein - Banana 4kg",
@@ -71,7 +71,7 @@
               "creatine_form": null,
               "attributes": {},
               "ships_to": null,
-              "scraped_at": "2026-12-22T09:26:17.593512Z"
+              "scraped_at": "2026-12-23T09:00:23.155527Z"
             },
             "quantity": 1,
             "unit_price": {
@@ -86,7 +86,7 @@
           },
           {
             "offer": {
-              "id": "eab64e70-86c0-43e8-b170-df95c1312f4a",
+              "id": "78b66524-5905-469b-a3e5-68d1b974af00",
               "retailer_slug": "bulk",
               "category": "creatine_monohydrate",
               "title": "Creatine Monohydrate Powder - Unflavoured 1kg",
@@ -108,7 +108,7 @@
               "creatine_form": null,
               "attributes": {},
               "ships_to": null,
-              "scraped_at": "2026-12-22T09:26:13.198113Z"
+              "scraped_at": "2026-12-23T09:00:18.794853Z"
             },
             "quantity": 2,
             "unit_price": {
@@ -151,7 +151,7 @@
       "creatine_monohydrate": "2000"
     },
     "shipping_confidence": "determined",
-    "created_at": "2026-12-22T09:26:17.780903Z"
+    "created_at": "2026-12-23T09:00:25.820442Z"
   },
   "retailer_rankings": [
     {
