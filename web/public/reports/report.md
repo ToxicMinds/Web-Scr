@@ -1,20 +1,22 @@
 # Supplement Optimizer Report
 
-_Generated: 2026-12-25 09:23:57 UTC_
+_Generated: 2026-12-26 08:57:16 UTC_
 Destination: **SK** · Base currency: **EUR**
 
 ## Best Basket
 
-- **Total: 189.36 EUR**  
-- Strategy: single_retailer  
+- **Total: 186.39 EUR**  
+- Strategy: multi_retailer  
 - Shipping confidence: determined  
 
-### bulk — 189.36 EUR (goods 189.36 EUR, shipping 0.00 EUR)
-- 1 × Pure Whey Protein™ - Chocolate 1kg @ 38.81 EUR = 38.81 EUR ([link](https://www.bulk.com/uk/products/pure-whey-protein/bpb-wpc8-0000))
-- 1 × Daily Whey Protein - Banana 4kg @ 91.75 EUR = 91.75 EUR ([link](https://www.bulk.com/uk/products/daily-whey/bpb-dwhe))
+### bulk — 67.02 EUR (goods 58.80 EUR, shipping 8.22 EUR)
 - 2 × Creatine Monohydrate Powder - Unflavoured 1kg @ 29.40 EUR = 58.80 EUR ([link](https://www.bulk.com/uk/products/creatine-monohydrate/bpb-cmon-0000))
 
-_Fulfilled: whey_protein: 5000 g, creatine_monohydrate: 2000 g_
+### protein_works — 119.37 EUR (goods 109.97 EUR, shipping 9.40 EUR)
+- 1 × Whey Protein 360 - Vanilla @ 15.28 EUR = 15.28 EUR ([link](https://www.theproteinworks.com/whey-protein-360-black-innovation))
+- 1 × Whey Protein 360 - Vanilla @ 94.69 EUR = 94.69 EUR ([link](https://www.theproteinworks.com/whey-protein-360-black-innovation))
+
+_Fulfilled: creatine_monohydrate: 2000 g, whey_protein: 5400.0 g_
 
 ## Retailer Rankings (whole basket, single retailer)
 
