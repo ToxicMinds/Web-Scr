@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T09:17:51.384923+00:00",
+  "generated_at": "2026-12-28T10:13:16.036374+00:00",
   "destination_country": "SK",
   "base_currency": "EUR",
   "best_basket": {
-    "id": "950d755b-4643-443f-9201-d078dfbf164b",
+    "id": "f9c76580-236b-4d86-b5e4-b60869761ae4",
     "strategy": "multi_retailer",
     "currency": "EUR",
     "sub_baskets": [
@@ -12,7 +12,7 @@
         "lines": [
           {
             "offer": {
-              "id": "ee5296b1-ae4c-447c-bc54-91066d41b4af",
+              "id": "47fe5b11-98af-4d7b-915e-7d16dc110c69",
               "retailer_slug": "bulk",
               "category": "creatine_monohydrate",
               "title": "Creatine Monohydrate Powder - Unflavoured 1kg",
@@ -34,7 +34,7 @@
               "creatine_form": null,
               "attributes": {},
               "ships_to": null,
-              "scraped_at": "2026-12-27T09:17:46.213078Z"
+              "scraped_at": "2026-12-28T10:13:11.140920Z"
             },
             "quantity": 2,
             "unit_price": {
@@ -72,7 +72,7 @@
         "lines": [
           {
             "offer": {
-              "id": "6296a5b3-3da4-4e31-b232-be4ebd08fcba",
+              "id": "7669e0d6-1b39-4deb-87ea-f987c845e164",
               "retailer_slug": "protein_works",
               "category": "whey_protein",
               "title": "Whey Protein 360 - Vanilla",
@@ -94,7 +94,7 @@
               "creatine_form": null,
               "attributes": {},
               "ships_to": null,
-              "scraped_at": "2026-12-27T09:17:46.747947Z"
+              "scraped_at": "2026-12-28T10:13:11.974412Z"
             },
             "quantity": 1,
             "unit_price": {
@@ -109,7 +109,7 @@
           },
           {
             "offer": {
-              "id": "4a95851a-047f-496c-9b79-b4e1ee91e3ff",
+              "id": "3e70d301-a20b-48ee-904d-127f5343c627",
               "retailer_slug": "protein_works",
               "category": "whey_protein",
               "title": "Whey Protein 360 - Vanilla",
@@ -131,7 +131,7 @@
               "creatine_form": null,
               "attributes": {},
               "ships_to": null,
-              "scraped_at": "2026-12-27T09:17:46.748039Z"
+              "scraped_at": "2026-12-28T10:13:11.974500Z"
             },
             "quantity": 1,
             "unit_price": {
@@ -174,7 +174,7 @@
       "whey_protein": "5400.0"
     },
     "shipping_confidence": "determined",
-    "created_at": "2026-12-27T09:17:51.383105Z"
+    "created_at": "2026-12-28T10:13:16.034795Z"
   },
   "retailer_rankings": [
     {
