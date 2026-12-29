@@ -1,6 +1,6 @@
 # Supplement Optimizer Report
 
-_Generated: 2026-12-28 10:13:16 UTC_
+_Generated: 2026-12-29 09:55:14 UTC_
 Destination: **SK** · Base currency: **EUR**
 
 ## Best Basket
