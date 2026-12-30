@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T09:55:14.691188+00:00",
+  "generated_at": "2026-12-30T09:45:47.802029+00:00",
   "destination_country": "SK",
   "base_currency": "EUR",
   "best_basket": {
-    "id": "40102184-a95b-456f-a13b-5bbea742dea1",
-    "strategy": "multi_retailer",
+    "id": "5e437e90-c451-4249-b7e7-68cb1b0d8d8b",
+    "strategy": "single_retailer",
     "currency": "EUR",
     "sub_baskets": [
       {
@@ -12,7 +12,81 @@
         "lines": [
           {
             "offer": {
-              "id": "2f525b90-5037-4433-b092-ae1d7863d44f",
+              "id": "f28cc69b-e435-43e8-b318-924a41f17e2b",
+              "retailer_slug": "bulk",
+              "category": "whey_protein",
+              "title": "Pure Whey Protein\u2122 - Chocolate 1kg",
+              "brand": "Bulk",
+              "url": "https://www.bulk.com/uk/products/pure-whey-protein/bpb-wpc8-0000",
+              "pack_content_g": "1000",
+              "price": {
+                "amount": "38.81",
+                "currency": "EUR"
+              },
+              "quantity_breaks": [],
+              "availability": "in_stock",
+              "protein_pct": null,
+              "serving_size_g": null,
+              "protein_per_serving_g": null,
+              "flavours": [
+                "Chocolate"
+              ],
+              "creatine_form": null,
+              "attributes": {},
+              "ships_to": null,
+              "scraped_at": "2026-12-30T09:45:43.371878Z"
+            },
+            "quantity": 1,
+            "unit_price": {
+              "amount": "38.81",
+              "currency": "EUR"
+            },
+            "line_total": {
+              "amount": "38.81",
+              "currency": "EUR"
+            },
+            "content_g": "1000"
+          },
+          {
+            "offer": {
+              "id": "981172e7-9c09-4c0e-94fd-3ffff827c3cd",
+              "retailer_slug": "bulk",
+              "category": "whey_protein",
+              "title": "Daily Whey Protein - Banana 4kg",
+              "brand": "Bulk",
+              "url": "https://www.bulk.com/uk/products/daily-whey/bpb-dwhe",
+              "pack_content_g": "4000",
+              "price": {
+                "amount": "91.75",
+                "currency": "EUR"
+              },
+              "quantity_breaks": [],
+              "availability": "in_stock",
+              "protein_pct": null,
+              "serving_size_g": null,
+              "protein_per_serving_g": null,
+              "flavours": [
+                "Banana"
+              ],
+              "creatine_form": null,
+              "attributes": {},
+              "ships_to": null,
+              "scraped_at": "2026-12-30T09:45:47.586655Z"
+            },
+            "quantity": 1,
+            "unit_price": {
+              "amount": "91.75",
+              "currency": "EUR"
+            },
+            "line_total": {
+              "amount": "91.75",
+              "currency": "EUR"
+            },
+            "content_g": "4000"
+          },
+          {
+            "offer": {
+              "id": "809feebf-a98c-4ccc-884b-83388f258df7",
               "retailer_slug": "bulk",
               "category": "creatine_monohydrate",
               "title": "Creatine Monohydrate Powder - Unflavoured 1kg",
@@ -34,7 +108,7 @@
               "creatine_form": null,
               "attributes": {},
               "ships_to": null,
-              "scraped_at": "2026-12-29T09:55:08.438934Z"
+              "scraped_at": "2026-12-30T09:45:41.939795Z"
             },
             "quantity": 2,
             "unit_price": {
@@ -49,7 +123,7 @@
           }
         ],
         "product_subtotal": {
-          "amount": "58.80",
+          "amount": "189.36",
           "currency": "EUR"
         },
         "coupon_code": null,
@@ -58,123 +132,26 @@
           "currency": "EUR"
         },
         "shipping_cost": {
-          "amount": "8.22",
-          "currency": "EUR"
-        },
-        "shipping_confidence": "determined",
-        "total": {
-          "amount": "67.02",
-          "currency": "EUR"
-        }
-      },
-      {
-        "retailer_slug": "protein_works",
-        "lines": [
-          {
-            "offer": {
-              "id": "e114f5e3-6fff-4059-8cb4-d5b8b10f22c9",
-              "retailer_slug": "protein_works",
-              "category": "whey_protein",
-              "title": "Whey Protein 360 - Vanilla",
-              "brand": "The Protein Works",
-              "url": "https://www.theproteinworks.com/whey-protein-360-black-innovation",
-              "pack_content_g": "600",
-              "price": {
-                "amount": "15.28",
-                "currency": "EUR"
-              },
-              "quantity_breaks": [],
-              "availability": "in_stock",
-              "protein_pct": null,
-              "serving_size_g": null,
-              "protein_per_serving_g": null,
-              "flavours": [
-                "Vanilla Cr\u00e8me"
-              ],
-              "creatine_form": null,
-              "attributes": {},
-              "ships_to": null,
-              "scraped_at": "2026-12-29T09:55:08.904855Z"
-            },
-            "quantity": 1,
-            "unit_price": {
-              "amount": "15.28",
-              "currency": "EUR"
-            },
-            "line_total": {
-              "amount": "15.28",
-              "currency": "EUR"
-            },
-            "content_g": "600"
-          },
-          {
-            "offer": {
-              "id": "bf85075e-fcec-4b07-b354-803217c7982b",
-              "retailer_slug": "protein_works",
-              "category": "whey_protein",
-              "title": "Whey Protein 360 - Vanilla",
-              "brand": "The Protein Works",
-              "url": "https://www.theproteinworks.com/whey-protein-360-black-innovation",
-              "pack_content_g": "4800.0",
-              "price": {
-                "amount": "94.69",
-                "currency": "EUR"
-              },
-              "quantity_breaks": [],
-              "availability": "in_stock",
-              "protein_pct": null,
-              "serving_size_g": null,
-              "protein_per_serving_g": null,
-              "flavours": [
-                "Vanilla Cr\u00e8me"
-              ],
-              "creatine_form": null,
-              "attributes": {},
-              "ships_to": null,
-              "scraped_at": "2026-12-29T09:55:08.905006Z"
-            },
-            "quantity": 1,
-            "unit_price": {
-              "amount": "94.69",
-              "currency": "EUR"
-            },
-            "line_total": {
-              "amount": "94.69",
-              "currency": "EUR"
-            },
-            "content_g": "4800.0"
-          }
-        ],
-        "product_subtotal": {
-          "amount": "109.97",
-          "currency": "EUR"
-        },
-        "coupon_code": null,
-        "coupon_discount": {
           "amount": "0.00",
           "currency": "EUR"
         },
-        "shipping_cost": {
-          "amount": "9.40",
-          "currency": "EUR"
-        },
         "shipping_confidence": "determined",
         "total": {
-          "amount": "119.37",
+          "amount": "189.36",
           "currency": "EUR"
         }
       }
     ],
     "total": {
-      "amount": "186.39",
+      "amount": "189.36",
       "currency": "EUR"
     },
     "fulfilled_g": {
-      "creatine_monohydrate": "2000",
-      "whey_protein": "5400.0"
+      "whey_protein": "5000",
+      "creatine_monohydrate": "2000"
     },
     "shipping_confidence": "determined",
-    "created_at": "2026-12-29T09:55:14.688630Z"
+    "created_at": "2026-12-30T09:45:47.799593Z"
   },
   "retailer_rankings": [
     {
